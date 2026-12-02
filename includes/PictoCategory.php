@@ -164,9 +164,8 @@ class PictoCategory {
 				}
 				break;
 			case 'pictocat':
-				// Force default style
-				$this->style = self::getWikiDefaultStyle( $mainConfig );
-				return;
+				$preventNoneStyle = true;
+				break;
 			default:
 				break;
 		}
